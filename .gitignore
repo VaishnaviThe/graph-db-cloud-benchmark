@@ -3,6 +3,7 @@ __pycache__/
 *.pyc
 .env
 data/raw/
+data/processed/
 results/raw/
 *.log
 .DS_Store
